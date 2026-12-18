@@ -1,0 +1,14 @@
+@import "./src/styles/base.css";
+@import "./src/styles/registration.css";
+@import "./src/styles/workspace.css";
+@import "./src/styles/booking-layout.css";
+@import "./src/styles/responsive.css";
+@import "./src/styles/auth-forms.css";
+@import "./src/styles/dashboard.css";
+@import "./src/styles/schedule.css";
+@import "./src/styles/workspace-responsive.css";
+@import "./src/styles/typography.css";
+@import "./src/styles/booking-details.css";
+@import "./src/styles/preview.css";
+@import "./src/styles/photo-and-inputs.css";
+@import "./src/styles/requests-and-time.css";
