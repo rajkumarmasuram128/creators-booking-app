@@ -1,0 +1,202 @@
+.schedule {
+  grid-template-columns: minmax(0, 1.93fr) minmax(310px, 1fr);
+}
+.schedule h3 {
+  font-size: 16px;
+  font-weight: 650;
+}
+.schedule .day {
+  padding: 12px 0;
+  min-height: 62px;
+  grid-template-columns: 23% 1fr auto;
+}
+.schedule .day .row {
+  justify-content: flex-start;
+  gap: 8px;
+}
+.schedule .day button {
+  font-size: 14px;
+  padding: 7px 11px;
+}
+.schedule .day button:has(svg) {
+  padding: 8px;
+}
+.schedule .day .plain {
+  font-size: 12px;
+  padding: 0;
+}
+.schedule .note {
+  background: #f5f4f3;
+}
+.schedule .note > div {
+  flex: 1;
+}
+.hours .note {
+  background: #f7f7f9;
+  margin-bottom: 0;
+}
+.bookingLink {
+  position: fixed;
+  bottom: 18px;
+  right: 32px;
+  background: white;
+  border: 1px solid #eee;
+  padding: 9px 12px 9px 18px;
+  box-shadow: 0 6px 25px #0002;
+  border-radius: 50px;
+  font-size: 12px;
+}
+.bookingLink button {
+  border-radius: 22px;
+  padding: 8px 16px;
+}
+.bookingLink small {
+  font-size: 10px;
+  font-weight: 400;
+}
+.pricing {
+  max-width: 640px;
+}
+.floating {
+  background: transparent;
+}
+.floating form {
+  position: fixed;
+  margin: 0;
+  width: 320px;
+  max-width: 95vw;
+  max-height: min(450px, 94vh);
+  overflow: auto;
+  gap: 12px;
+  padding: 16px;
+  font-size: 13px;
+  border-radius: 14px;
+  box-shadow: 0 4px 24px #0002;
+}
+.floating h2 {
+  font-size: 15px;
+}
+.floating .note {
+  margin: 0;
+}
+.floating span,
+.copy label:has(:disabled) {
+  color: #858590;
+}
+.time select {
+  width: 100%;
+  display: block;
+  margin-top: 4px;
+  padding: 4px;
+  background: white;
+}
+.time option {
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+.time option:checked {
+  background: #f3f2f1;
+  color: #18181e;
+  font-weight: 600;
+}
+.leave,
+.switch {
+  max-width: 480px;
+}
+.leave .row button,
+.switch .row button,
+.notice .row:last-child button {
+  flex: 1;
+}
+.leave .row:first-child button,
+.switch .row:first-child button {
+  display: none;
+}
+.away {
+  gap: 14px;
+  max-width: 510px;
+}
+.away p {
+  margin: 0;
+}
+.away article {
+  padding: 14px;
+}
+.away article span {
+  color: #808085;
+  font-size: 12px;
+}
+.away input {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+}
+.away input[type="hidden"] {
+  display: none;
+}
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  align-items: center;
+  row-gap: 3px;
+  margin: 8px 0;
+}
+.calendar button {
+  padding: 8px 0;
+  border: none;
+}
+.calendar button:disabled {
+  background: white;
+  color: #bbb;
+}
+.calendar .range {
+  background: #efedf5;
+  border-radius: 0;
+}
+.conflicts {
+  background: #fff6e8;
+  color: #986010;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 12px;
+}
+.conflicts p {
+  margin: 8px 0;
+  color: #383332;
+}
+.skeleton {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.skeleton article:nth-child(n + 5) {
+  grid-column: span 2;
+  min-height: 480px;
+}
+.skeleton i {
+  display: block;
+  width: 68%;
+  background: #e4e3e7;
+  height: 12px;
+  border-radius: 6px;
+  margin: 12px 0;
+}
+.skeleton i:nth-child(2) {
+  width: 45%;
+}
+.notice {
+  position: fixed;
+  right: 28px;
+  top: 26px;
+  box-shadow: 0 6px 24px #0002;
+  width: min(410px, 94vw);
+  font-size: 13px;
+}
+.notice .row:last-child {
+  margin-top: 14px;
+}
+.notice .initial {
+  width: 44px;
+  height: 44px;
+}

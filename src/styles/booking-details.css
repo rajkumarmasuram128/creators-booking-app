@@ -1,0 +1,202 @@
+.schedule .hours > p {
+  line-height: 1.45;
+}
+.app .detailsVeil {
+  padding: 0;
+  justify-content: flex-end;
+  background: #18181b36;
+}
+.drawer {
+  margin: 0;
+  width: min(500px, 100%);
+  min-height: 100%;
+  height: 100%;
+  overflow: auto;
+  border: 0;
+  border-radius: 0;
+  padding: 28px;
+  gap: 0;
+}
+.drawer > .row:first-child h2:before {
+  content: none;
+}
+.drawer h2 {
+  font-size: 18px;
+}
+.drawer .initial {
+  width: 46px;
+  height: 46px;
+  align-self: flex-start;
+  background: #f4f6f9;
+}
+.drawer > .row:first-child {
+  align-items: flex-start;
+}
+.drawer > span {
+  margin: -20px 0 18px 64px;
+  color: #63636b;
+  font-size: 13px;
+}
+.drawer > span .badge {
+  display: table;
+}
+.drawer > article {
+  padding: 0 12px 20px 38px;
+  border: none;
+  border-top: 1px solid #eee;
+  border-radius: 0;
+}
+.drawer article p {
+  margin: 16px 0 4px;
+  color: #777;
+  font-size: 13px;
+}
+.drawer article p svg {
+  margin-left: -28px;
+  margin-right: 6px;
+}
+.drawer .note {
+  font-size: 12px;
+  color: #767680;
+}
+.drawer .note p {
+  color: #212126;
+}
+.declineVeil .dialog {
+  width: min(100%, 500px);
+  gap: 16px;
+  font-size: 13px;
+  border-radius: 16px;
+}
+.declineVeil .dialog h2 {
+  font-size: 18px;
+}
+.declineVeil .dialog > span {
+  margin-top: -14px;
+  color: #65656b;
+}
+.declineVeil .chips {
+  gap: 6px;
+  margin-top: -10px;
+}
+.declineVeil .chips button {
+  font-weight: 450;
+  font-size: 12px;
+  padding: 6px 10px;
+  min-height: 28px !important;
+}
+.declineVeil .note {
+  margin: 0;
+  font-size: 12px;
+}
+.declineVeil textarea {
+  font-size: 13px;
+}
+.preview .avatar {
+  object-fit: cover;
+}
+.preview .layout > article {
+  font-size: 10px;
+}
+.preview .columns h3 {
+  font-size: 12px;
+}
+.preview .cover {
+  aspect-ratio: 210.93/219.72;
+}
+.preview .columns > div:first-child p {
+  font-size: 9px;
+  margin: 8px;
+}
+.preview .columns > div:first-child .row {
+  padding: 0 8px;
+  justify-content: space-between;
+}
+.preview .columns > div:first-child .brand {
+  padding: 8px 18px;
+}
+.preview .columns > div:first-child article {
+  background: white;
+  text-align: left;
+}
+.preview .columns > div:nth-child(2) {
+  text-align: left;
+}
+.preview .columns > div:last-child .brand {
+  margin-bottom: 0;
+}
+.preview .layout > article > .row {
+  margin: 0;
+}
+.preview .swatch {
+  margin-bottom: 10px;
+}
+@media (max-width: 780px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+  .dashboard .request button,
+  .upcoming button {
+    padding: 8px;
+    font-size: 12px;
+  }
+  .dashboard .request {
+    padding: 13px;
+  }
+  .dashboard .upcoming > .row {
+    padding: 10px;
+  }
+  .schedule .day button:not(.plain) {
+    font-size: 12px;
+  }
+  .drawer {
+    padding: 20px;
+  }
+  .drawer > span {
+    margin-top: -15px;
+  }
+  .app main > header > .row {
+    gap: 6px;
+  }
+  .app header select {
+    max-width: 145px;
+  }
+  .introText {
+    padding-top: 60px;
+  }
+  .introText h1 {
+    font-size: 32px;
+  }
+  .introText p {
+    font-size: 16px;
+  }
+  .auth .row b,
+  .auth .row button {
+    font-size: 13px;
+  }
+  .auth .row {
+    flex-wrap: wrap;
+  }
+  .auth.small .row {
+    flex-wrap: nowrap;
+  }
+  .app .hero h1 {
+    font-size: 26px;
+  }
+  .stats p {
+    font-size: 12px;
+  }
+  .stats article {
+    min-height: 110px;
+  }
+  .preview .cover {
+    aspect-ratio: 1.1;
+  }
+  .bookingLink {
+    font-size: 11px;
+    max-width: 96%;
+  }
+  .bookingLink button {
+    padding: 7px 11px;
+  }
+}

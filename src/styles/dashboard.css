@@ -1,0 +1,210 @@
+/* Workspace */
+.app main {
+  padding-top: 32px;
+}
+.app header {
+  margin: 0 0 22px;
+}
+.app main h1 {
+  font-size: 26px;
+  font-weight: 650;
+}
+.app main .hero h1 {
+  font-size: 38px;
+}
+.app .hero {
+  padding: 54px 56px;
+}
+.app main > button.plain {
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+.priceSwitch {
+  float: right;
+  color: #65656b;
+}
+.app aside .account small {
+  display: block;
+  margin: 0;
+  letter-spacing: 0;
+  font-weight: 400;
+}
+.account span {
+  text-align: left;
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.stats {
+  gap: 22px;
+  padding: 8px 0 26px;
+  margin-bottom: 30px;
+}
+.stats article {
+  border-color: #f3f3f5;
+  padding: 10px 14px 14px;
+}
+.stats .note {
+  border-radius: 3px;
+  background: #f6f5f5;
+  padding: 7px 4px;
+  color: #68686f;
+  font-size: 15px;
+}
+.stats h2 {
+  font-size: 20px;
+  line-height: 1.2;
+}
+.stats p {
+  margin: 22px 4px 0;
+}
+.stats .note svg {
+  background: #eee5f3;
+  padding: 2px;
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  color: #765295;
+}
+.dashboard .next {
+  padding: 21px;
+}
+.next .row:first-child span:first-child {
+  border-radius: 18px;
+  padding: 4px 10px;
+  background: #ffffff16;
+}
+.next .row {
+  font-size: 12px;
+  color: #c2c2ca;
+}
+.next .row:nth-child(2) {
+  margin: 14px 0;
+}
+.next h3 {
+  margin: 0;
+  color: white;
+}
+.next .initial {
+  width: 42px;
+  height: 42px;
+  background: #ffffff19;
+  color: white;
+  margin: 0;
+}
+.next .red,
+.red {
+  background: #d94a49;
+  color: white;
+}
+.next button:disabled {
+  background: #ffffff19;
+  color: #ddd;
+}
+.live {
+  background: #fff0f0;
+  color: #d34444;
+}
+.waiting {
+  background: transparent;
+  color: #333;
+}
+.summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.summary article {
+  font-size: 12px;
+  color: #666;
+  padding: 14px;
+}
+.summary article:last-child {
+  grid-column: 1/-1;
+}
+.summary article svg {
+  display: block;
+  margin-bottom: 8px;
+}
+.refund {
+  position: fixed;
+  z-index: 100;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 94vw;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 20px;
+  border-radius: 12px;
+  background: #218758;
+  color: white;
+  font-size: 14px;
+}
+.refund button {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  min-height: 0;
+  color: inherit;
+  text-decoration: underline;
+}
+.summary h2 {
+  color: #18181e;
+  margin: 8px 0;
+}
+.upcoming .initial,
+.request .initial {
+  width: 23px;
+  height: 23px;
+  font-size: 12px;
+  background: #f7f7f9;
+  margin-right: 4px;
+}
+.upcoming > .row {
+  padding: 16px 22px;
+  gap: 12px;
+}
+.upcoming .initial {
+  align-self: flex-start;
+  margin-top: 6px;
+}
+.request {
+  padding: 20px 22px;
+}
+.request p {
+  margin: 3px 0 14px;
+}
+.request .quote,
+.collision {
+  margin: 10px 0;
+  font-size: 13px;
+}
+.dashboard .request svg {
+  width: 14px;
+  height: 14px;
+}
+.drawer {
+  padding: 28px;
+}
+.drawer > .row:first-child h2:before {
+  content: "●";
+  color: #eee;
+  margin-right: 12px;
+}
+.drawer > .row:last-child {
+  justify-content: flex-end;
+  border-top: 1px solid #eee;
+  padding-top: 16px;
+}
+.drawer > .row:last-child button:first-child {
+  color: #d44;
+  border-color: #f0aeae;
+}
+.drawer .note p {
+  font-size: 15px;
+  margin: 6px 0;
+}

@@ -1,0 +1,104 @@
+/* Photo and embedded website bounds */
+.auth.small .avatar img {
+  display: block;
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+}
+.avatar span {
+  inset: calc(100% + 8px) auto auto 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  color: #55545c;
+}
+.auth.small .avatar:has(img) {
+  margin-bottom: 56px;
+}
+.zoomLine {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #6d6d75;
+}
+.zoomLine svg:last-child {
+  width: 22px;
+  height: 22px;
+}
+.auth.center .zoomLine input[type="range"] {
+  appearance: none;
+  height: 4px;
+  margin: 28px 0;
+  background: #ececef;
+  border: none;
+  cursor: pointer;
+}
+.zoomLine input::-webkit-slider-thumb {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #f1f0ef;
+  box-shadow: 0 1px 4px #0002;
+}
+.preview .layout > article {
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  min-width: 0;
+}
+.preview .layout > article > .row {
+  padding-inline: 20px;
+}
+.preview .columns > div:first-child .row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  font-size: 9px;
+}
+.preview .columns > div:first-child .brand {
+  padding: 8px 4px;
+}
+.preview .layout > article .note {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.preview .columns .avatar {
+  display: block;
+  object-fit: cover;
+}
+.preview .columns article .brand {
+  white-space: normal;
+}
+.auth.otp > button:first-child {
+  margin-bottom: 24px;
+}
+.auth .password input[aria-invalid="true"],
+.auth.welcome input[aria-invalid="true"],
+.auth.small input[aria-invalid="true"] {
+  color: #25252c;
+}
+.auth.small:has(.suggest) > button:last-child {
+  opacity: 1;
+}
+.auth .digits span {
+  height: auto;
+}
+.introText button + button {
+  margin-left: 8px;
+}
+.fanTabs {
+  background: #f6f6f7;
+  display: inline-flex;
+  padding: 4px;
+  border-radius: 9px;
+  margin-bottom: 12px;
+}
+.fanTabs button {
+  padding: 7px 20px;
+  border: none;
+  background: transparent;
+}
+.fanTabs .dark {
+  background: #18181e;
+}
